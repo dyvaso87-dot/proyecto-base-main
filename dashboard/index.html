@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Examen · Dashboard financiero</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Unidad III · Examen práctico</p>
+        <h1>Auditoría del cierre financiero</h1>
+      </div>
+      <div class="session-box">
+        <label for="token">Sesión de prueba</label>
+        <select id="token">
+          <option value="admin-empresa-a">Ana · Administradora · Empresa A</option>
+          <option value="consulta-empresa-a">Carlos · Consulta · Empresa A</option>
+          <option value="admin-empresa-b">Beatriz · Administradora · Empresa B</option>
+          <option value="sin-lectura-empresa-a">Samuel · Sin permisos · Empresa A</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section class="notice">
+        <strong>Proyecto deliberadamente defectuoso.</strong>
+        Diagnostica antes de modificar. Los TODO del examen están en el código y en
+        <code>INSTRUCCIONES_EXAMEN.md</code>.
+      </section>
+
+      <section class="panel controls">
+        <div>
+          <label for="account">Cuenta</label>
+          <select id="account"></select>
+        </div>
+        <div>
+          <label for="from-date">Desde</label>
+          <input id="from-date" type="date" value="2026-11-01" />
+        </div>
+        <div>
+          <label for="to-date">Hasta</label>
+          <input id="to-date" type="date" value="2026-11-07" />
+        </div>
+        <div>
+          <label for="delay">Retraso de prueba</label>
+          <select id="delay">
+            <option value="0">Sin retraso</option>
+            <option value="1200">1.2 segundos</option>
+          </select>
+        </div>
+        <button id="refresh" type="button">Actualizar</button>
+      </section>
+
+      <p id="status" class="status" role="status">Cargando…</p>
+
+      <section class="metrics" aria-label="Indicadores">
+        <article>
+          <span>Saldo inicial</span>
+          <strong id="opening">$0.00</strong>
+        </article>
+        <article>
+          <span>Ingresos</span>
+          <strong id="income">$0.00</strong>
+        </article>
+        <article>
+          <span>Egresos</span>
+          <strong id="expense">$0.00</strong>
+        </article>
+        <article>
+          <span>Saldo final</span>
+          <strong id="closing">$0.00</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Serie diaria</p>
+            <h2>Ingresos, egresos y saldo acumulado</h2>
+          </div>
+          <span id="period-label"></span>
+        </div>
+        <div class="chart-legend">
+          <span><i class="income"></i>Ingresos</span>
+          <span><i class="expense"></i>Egresos</span>
+          <span><i class="balance"></i>Saldo</span>
+        </div>
+        <div id="chart" class="chart" aria-label="Gráfica financiera"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Evidencia</p>
+            <h2>Puntos devueltos por GraphQL</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Ingresos</th>
+                <th>Egresos</th>
+                <th>Net</th>
+                <th>Saldo</th>
+              </tr>
+            </thead>
+            <tbody id="points"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel mutation-panel">
+        <div>
+          <p class="eyebrow">Prueba de confiabilidad</p>
+          <h2>Enviar dos veces la misma operación</h2>
+          <p>
+            La misma llave y los mismos datos deben devolver el mismo identificador.
+          </p>
+        </div>
+        <button id="duplicate-test" type="button">Ejecutar doble envío</button>
+        <pre id="mutation-result">Todavía no se ha ejecutado.</pre>
+      </section>
+    </main>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

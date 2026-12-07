@@ -1,0 +1,213 @@
+@page {
+  size: Letter;
+  margin: 17mm 0 16mm;
+
+  @top-center {
+    content: "Unidad III  ·  Examen práctico  ·  Auditoría del cierre financiero";
+    width: calc(100% - 32mm);
+    padding-bottom: 5px;
+    border-bottom: 0.5px solid #cbd5dc;
+    color: #687783;
+    font: 7.5pt Arial, Helvetica, sans-serif;
+    text-align: left;
+  }
+
+  @bottom-left {
+    content: "Fundamentos de Arquitectura de Software y Desarrollo Backend";
+    width: 84%;
+    padding: 5px 0 0 16mm;
+    color: #687783;
+    font: 7.2pt Arial, Helvetica, sans-serif;
+    text-align: left;
+  }
+
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    width: 16%;
+    padding: 5px 16mm 0 0;
+    color: #687783;
+    font: 7.2pt Arial, Helvetica, sans-serif;
+    text-align: right;
+  }
+
+  @bottom-center {
+    content: "";
+    width: calc(100% - 32mm);
+    padding-top: 5px;
+    border-top: 0.5px solid #cbd5dc;
+  }
+}
+
+@page :first {
+  margin-top: 0;
+
+  @top-center {
+    content: none;
+    border: 0;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 9.8pt;
+}
+
+body {
+  max-width: 100%;
+  margin: 0;
+  color: #262b2f;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.28;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.activity-cover {
+  margin: 0 0 24px;
+  padding: 18px 16mm 20px;
+  border-bottom: 5px solid #1689aa;
+  color: #ffffff;
+  background: #193b4b;
+}
+
+.cover-eyebrow {
+  margin-bottom: 5px;
+  font-size: 8.2pt;
+}
+
+.cover-unit {
+  margin-bottom: 2px;
+  font-size: 17pt;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.cover-title {
+  margin-bottom: 7px;
+  font-size: 10.8pt;
+}
+
+.cover-week {
+  font-size: 8.2pt;
+}
+
+.body-content {
+  margin: 0 16mm;
+}
+
+h1 {
+  display: none;
+}
+
+h2 {
+  margin: 17px 7px 8px;
+  padding: 6px 9px;
+  color: #ffffff;
+  background: #193b4b;
+  font-size: 10.7pt;
+  line-height: 1.15;
+  break-after: avoid-page;
+}
+
+h3 {
+  margin: 14px 7px 6px;
+  color: #087a9b;
+  font-size: 10.8pt;
+  line-height: 1.2;
+  break-after: avoid-page;
+}
+
+p {
+  margin: 6px 7px 8px;
+  orphans: 3;
+  widows: 3;
+}
+
+strong {
+  font-weight: 700;
+}
+
+ul,
+ol {
+  margin: 5px 7px 9px 27px;
+  padding: 0;
+}
+
+li {
+  margin: 2px 0;
+  padding-left: 1px;
+}
+
+table {
+  width: calc(100% - 14px);
+  margin: 8px 7px 11px;
+  border-collapse: collapse;
+  font-size: 7.25pt;
+  line-height: 1.18;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tr {
+  break-inside: avoid;
+}
+
+th {
+  padding: 5px;
+  border: 0.5px solid #244c5e;
+  color: #ffffff;
+  background: #193b4b;
+  text-align: left;
+}
+
+td {
+  padding: 4px 5px;
+  border-right: 0.5px solid #b8cbd3;
+  border-left: 0.5px solid #b8cbd3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #e8f0f3;
+}
+
+code {
+  padding: 0;
+  color: #66717a;
+  background: transparent;
+  font-family: "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.82em;
+}
+
+pre {
+  margin: 8px 7px 10px;
+  padding: 9px 10px;
+  border: 0;
+  background: #f1f3f5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+pre code {
+  color: #59636b;
+  font-size: 6.9pt;
+  line-height: 1.22;
+}
+
+blockquote {
+  margin: 8px 7px 10px;
+  padding: 8px 10px;
+  border-left: 3px solid #1689aa;
+  color: #324853;
+  background: #eef4f6;
+}
+
+a {
+  color: #087a9b;
+  text-decoration: none;
+}

@@ -1,0 +1,49 @@
+# Encabezado para GraphiQL:
+# { "Authorization": "Bearer admin-empresa-a" }
+
+query Cuentas {
+  viewer {
+    name
+    companyId
+    permissions
+  }
+  accounts {
+    id
+    name
+    currency
+  }
+}
+
+query SerieBanco {
+  accountFinancialSeries(
+    accountId: "account-a-bank"
+    fromDate: "2026-11-01"
+    toDate: "2026-11-07"
+  ) {
+    openingBalance
+    closingBalance
+    points {
+      date
+      totalIncome
+      totalExpense
+      net
+      balance
+    }
+  }
+}
+
+mutation PrimerEnvio {
+  createTransaction(
+    input: {
+      accountId: "account-a-bank"
+      transactionDate: "2026-11-07"
+      transactionType: "INCOME"
+      amount: "25.00"
+      idempotencyKey: "exam-key-001"
+    }
+  ) {
+    id
+    amount
+    idempotencyKey
+  }
+}
