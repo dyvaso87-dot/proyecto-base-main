@@ -273,12 +273,10 @@ No se implementó esta característica; es solo la propuesta de diseño.
 
 ## 5. Uso responsable de IA
 
-- **En qué tareas la utilicé:** [COMPLETA: p. ej. entender los defectos de cada TODO,
-  proponer la corrección de `services.py` y `store.py`, la estrategia de cancelación en
-  `app.js`, la redacción de pruebas y borradores del README].
-- **Qué tuve que corregir:** [COMPLETA con algo real que tú hayas revisado o corregido,
-  p. ej. un `import` faltante, una condición mal escrita o un valor que no coincidía
-  con los datos del proyecto].
+- **En qué tareas la utilicé:** Me apoye para la ayuda con el codigo que se manejo para solucioanr los problemas 
+    que se vieron a lo largo de este proyecto
+- **Qué tuve que corregir:** Que todo estuviera bien escrito y que las pruebas que se realizaron estuvieran
+    funciondo de manera correcta y eficciente
 - **Cómo comprobé las invariantes:**
   - Ejecuté `pytest` completo y revisé que pasaran las 12 visibles y mis 3 propias.
   - Rompí el código a propósito (por ejemplo, quité la comprobación `is_active`) para
